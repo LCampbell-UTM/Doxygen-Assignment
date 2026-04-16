@@ -1,0 +1,179 @@
+\doxysection{Employee Class Reference}
+\hypertarget{class_employee}{}\label{class_employee}\index{Employee@{Employee}}
+
+
+Represents a generic employee.  
+
+
+
+
+{\ttfamily \+\#include $<$Employee.\+h$>$}
+
+Inheritance diagram for Employee:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_employee}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \doxymbox{\hyperlink{class_employee_a79556ad700627dba88049f487a34a762}{print}} ()
+\begin{DoxyCompactList}\small\item\em Prints employee information. \end{DoxyCompactList}\item 
+virtual double \doxymbox{\hyperlink{class_employee_a01c2c44e15434237db28832f6972e960}{calculate\+Pay}} ()
+\begin{DoxyCompactList}\small\item\em Calculates total pay. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_employee_a67c345031cf63f515fb09dc675dee5f3}{anniversary}} ()
+\begin{DoxyCompactList}\small\item\em Updates employee for an anniversary. \end{DoxyCompactList}\item 
+\Hypertarget{class_employee_a003c7bd08c40924e381eb0750cbb906f}\label{class_employee_a003c7bd08c40924e381eb0750cbb906f} 
+{\bfseries Employee} ()
+\begin{DoxyCompactList}\small\item\em Default constructor. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_employee_ad0c935ef9a290a82dcf7865172c90148}{Employee}} (int \doxymbox{\hyperlink{class_employee_a832bbae4ee8a704b917f82c4d497bbac}{ID}}, int \doxymbox{\hyperlink{class_employee_a3e4862d9dfc73becb459a562fa2e25f5}{years}}, double \doxymbox{\hyperlink{class_employee_ac31134abb9b4004fc015e51ef579b069}{hourly\+Rate}}, float \doxymbox{\hyperlink{class_employee_afde35c73d02eb1cfe89e23a80998b42e}{hours\+Worked}})
+\begin{DoxyCompactList}\small\item\em Constructs an \doxylink{class_employee}{Employee}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+double \doxymbox{\hyperlink{class_employee_ac31134abb9b4004fc015e51ef579b069}{hourly\+Rate}}
+\item 
+float \doxymbox{\hyperlink{class_employee_afde35c73d02eb1cfe89e23a80998b42e}{hours\+Worked}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{class_employee_a832bbae4ee8a704b917f82c4d497bbac}{ID}}
+\item 
+int \doxymbox{\hyperlink{class_employee_a3e4862d9dfc73becb459a562fa2e25f5}{years}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a generic employee. 
+
+\label{doc-constructors}
+\Hypertarget{class_employee_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_employee_ad0c935ef9a290a82dcf7865172c90148}\index{Employee@{Employee}!Employee@{Employee}}
+\index{Employee@{Employee}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{Employee()}{Employee()}}
+{\footnotesize\ttfamily \label{class_employee_ad0c935ef9a290a82dcf7865172c90148} 
+Employee::\+\+Employee (\begin{DoxyParamCaption}\item[{int}]{ID}{, }\item[{int}]{years}{, }\item[{double}]{hourly\+Rate}{, }\item[{float}]{hours\+Worked}{}\end{DoxyParamCaption})}
+
+
+
+Constructs an \doxylink{class_employee}{Employee}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \doxylink{class_employee_a832bbae4ee8a704b917f82c4d497bbac}{ID}} & \doxylink{class_employee}{Employee} ID \\
+\hline
+{\em \doxylink{class_employee_a3e4862d9dfc73becb459a562fa2e25f5}{years}} & Years employed \\
+\hline
+{\em \doxylink{class_employee_ac31134abb9b4004fc015e51ef579b069}{hourly\+Rate}} & Hourly pay rate \\
+\hline
+{\em \doxylink{class_employee_afde35c73d02eb1cfe89e23a80998b42e}{hours\+Worked}} & Hours worked \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_employee_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_employee_a67c345031cf63f515fb09dc675dee5f3}\index{Employee@{Employee}!anniversary@{anniversary}}
+\index{anniversary@{anniversary}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{anniversary()}{anniversary()}}
+{\footnotesize\ttfamily \label{class_employee_a67c345031cf63f515fb09dc675dee5f3} 
+void Employee::\+anniversary (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Updates employee for an anniversary. 
+
+Increments years and slightly increases hourly rate. \Hypertarget{class_employee_a01c2c44e15434237db28832f6972e960}\index{Employee@{Employee}!calculatePay@{calculatePay}}
+\index{calculatePay@{calculatePay}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{calculatePay()}{calculatePay()}}
+{\footnotesize\ttfamily \label{class_employee_a01c2c44e15434237db28832f6972e960} 
+double Employee::\+calculate\+Pay (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Calculates total pay. 
+
+\begin{DoxyReturn}{Returns}
+Total pay based on hourly rate and hours worked 
+\end{DoxyReturn}
+
+
+Reimplemented in \doxymbox{\hyperlink{class_officer_a1fa1aad39b9e95be7a088990ebf17059}{Officer}}, and \doxymbox{\hyperlink{class_supervisor_aa37daa89523c08b84ae8141299e036f8}{Supervisor}}.
+
+
+
+Referenced by \doxymbox{\hyperlink{class_supervisor_aa37daa89523c08b84ae8141299e036f8}{Supervisor::\+calculate\+Pay()}}.
+
+\Hypertarget{class_employee_a79556ad700627dba88049f487a34a762}\index{Employee@{Employee}!print@{print}}
+\index{print@{print}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{print()}{print()}}
+{\footnotesize\ttfamily \label{class_employee_a79556ad700627dba88049f487a34a762} 
+void Employee::\+print (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Prints employee information. 
+
+
+
+Reimplemented in \doxymbox{\hyperlink{class_officer_aeadece05a1a0b7fb29bd412830d2e07a}{Officer}}, and \doxymbox{\hyperlink{class_supervisor_a92483dc9a54904d79b46c6ec4efb3f54}{Supervisor}}.
+
+
+
+Referenced by \doxymbox{\hyperlink{class_officer_aeadece05a1a0b7fb29bd412830d2e07a}{Officer::\+print()}}, and \doxymbox{\hyperlink{class_supervisor_a92483dc9a54904d79b46c6ec4efb3f54}{Supervisor::\+print()}}.
+
+
+
+\label{doc-variable-members}
+\Hypertarget{class_employee_doc-variable-members}
+\doxysubsection{Member Data Documentation}
+\Hypertarget{class_employee_ac31134abb9b4004fc015e51ef579b069}\index{Employee@{Employee}!hourlyRate@{hourlyRate}}
+\index{hourlyRate@{hourlyRate}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{hourlyRate}{hourlyRate}}
+{\footnotesize\ttfamily \label{class_employee_ac31134abb9b4004fc015e51ef579b069} 
+double Employee::\+hourly\+Rate\hspace{0.3cm}{\ttfamily [protected]}}
+
+Hourly pay rate 
+
+Referenced by \doxymbox{\hyperlink{class_employee_a67c345031cf63f515fb09dc675dee5f3}{anniversary()}}, \doxymbox{\hyperlink{class_employee_a01c2c44e15434237db28832f6972e960}{calculate\+Pay()}}, \doxymbox{\hyperlink{class_officer_a1fa1aad39b9e95be7a088990ebf17059}{Officer::\+calculate\+Pay()}}, \doxymbox{\hyperlink{class_employee_a003c7bd08c40924e381eb0750cbb906f}{Employee()}}, \doxymbox{\hyperlink{class_employee_ad0c935ef9a290a82dcf7865172c90148}{Employee()}}, \doxymbox{\hyperlink{class_officer_ac75c45d6e8628606278cb4ce6596f67f}{Officer::\+\+Officer()}}, \doxymbox{\hyperlink{class_employee_a79556ad700627dba88049f487a34a762}{print()}}, and \doxymbox{\hyperlink{class_supervisor_a02d9245744652deb20e9408001d6ed3b}{Supervisor::\+\+Supervisor()}}.
+
+\Hypertarget{class_employee_afde35c73d02eb1cfe89e23a80998b42e}\index{Employee@{Employee}!hoursWorked@{hoursWorked}}
+\index{hoursWorked@{hoursWorked}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{hoursWorked}{hoursWorked}}
+{\footnotesize\ttfamily \label{class_employee_afde35c73d02eb1cfe89e23a80998b42e} 
+float Employee::\+hours\+Worked\hspace{0.3cm}{\ttfamily [protected]}}
+
+Total hours worked 
+
+Referenced by \doxymbox{\hyperlink{class_employee_a01c2c44e15434237db28832f6972e960}{calculate\+Pay()}}, \doxymbox{\hyperlink{class_officer_a1fa1aad39b9e95be7a088990ebf17059}{Officer::\+calculate\+Pay()}}, \doxymbox{\hyperlink{class_employee_a003c7bd08c40924e381eb0750cbb906f}{Employee()}}, \doxymbox{\hyperlink{class_employee_ad0c935ef9a290a82dcf7865172c90148}{Employee()}}, \doxymbox{\hyperlink{class_officer_ac75c45d6e8628606278cb4ce6596f67f}{Officer::\+\+Officer()}}, \doxymbox{\hyperlink{class_employee_a79556ad700627dba88049f487a34a762}{print()}}, and \doxymbox{\hyperlink{class_supervisor_a02d9245744652deb20e9408001d6ed3b}{Supervisor::\+\+Supervisor()}}.
+
+\Hypertarget{class_employee_a832bbae4ee8a704b917f82c4d497bbac}\index{Employee@{Employee}!ID@{ID}}
+\index{ID@{ID}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{ID}{ID}}
+{\footnotesize\ttfamily \label{class_employee_a832bbae4ee8a704b917f82c4d497bbac} 
+int Employee::\+\+ID\hspace{0.3cm}{\ttfamily [private]}}
+
+\doxylink{class_employee}{Employee} ID 
+
+Referenced by \doxymbox{\hyperlink{class_employee_a67c345031cf63f515fb09dc675dee5f3}{anniversary()}}, \doxymbox{\hyperlink{class_employee_a003c7bd08c40924e381eb0750cbb906f}{Employee()}}, \doxymbox{\hyperlink{class_employee_ad0c935ef9a290a82dcf7865172c90148}{Employee()}}, \doxymbox{\hyperlink{class_officer_ac75c45d6e8628606278cb4ce6596f67f}{Officer::\+\+Officer()}}, \doxymbox{\hyperlink{class_employee_a79556ad700627dba88049f487a34a762}{print()}}, and \doxymbox{\hyperlink{class_supervisor_a02d9245744652deb20e9408001d6ed3b}{Supervisor::\+\+Supervisor()}}.
+
+\Hypertarget{class_employee_a3e4862d9dfc73becb459a562fa2e25f5}\index{Employee@{Employee}!years@{years}}
+\index{years@{years}!Employee@{Employee}}
+\doxysubsubsection{\texorpdfstring{years}{years}}
+{\footnotesize\ttfamily \label{class_employee_a3e4862d9dfc73becb459a562fa2e25f5} 
+int Employee::\+years\hspace{0.3cm}{\ttfamily [private]}}
+
+Number of years employed 
+
+Referenced by \doxymbox{\hyperlink{class_employee_a67c345031cf63f515fb09dc675dee5f3}{anniversary()}}, \doxymbox{\hyperlink{class_employee_a003c7bd08c40924e381eb0750cbb906f}{Employee()}}, \doxymbox{\hyperlink{class_employee_ad0c935ef9a290a82dcf7865172c90148}{Employee()}}, \doxymbox{\hyperlink{class_officer_ac75c45d6e8628606278cb4ce6596f67f}{Officer::\+\+Officer()}}, \doxymbox{\hyperlink{class_employee_a79556ad700627dba88049f487a34a762}{print()}}, and \doxymbox{\hyperlink{class_supervisor_a02d9245744652deb20e9408001d6ed3b}{Supervisor::\+\+Supervisor()}}.
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+Employee.\+h\item 
+Employee.\+cpp\end{DoxyCompactItemize}

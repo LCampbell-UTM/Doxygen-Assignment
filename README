@@ -1,0 +1,15 @@
+# Doxygen Assignment
+
+## Overview
+This project demonstrates the use of Doxygen to generate documentation for a prior assignment in this course.
+
+## Files
+- Employee.h / Employee.cpp  
+- Supervisor.h / Supervisor.cpp  
+- Officer.h / Officer.cpp  
+- main.cpp  
+- doxyConfig  
+- README
+- docs/html
+- docs/latex
+
